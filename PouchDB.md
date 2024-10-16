@@ -1,0 +1,1 @@
+# Informations on how to use PouchDB in our project.
