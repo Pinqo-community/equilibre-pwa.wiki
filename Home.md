@@ -1,1 +1,1 @@
-Welcome to the mental-health-app wiki!
+# Welcome to the _Equilibre_ project wiki!
